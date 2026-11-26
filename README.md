@@ -1,6 +1,6 @@
 # ASTRA: Autonomous Scientific Discovery in Astrophysics - see published paper at: RAS Techniques and Instruments, Volume 5, 2026, rzag088, https://doi.org/10.1093/rasti/rzag088
 
-ASTRA is a unified AGI-inspired framework for autonomous hypothesis generation and validation in astronomy and astrophysics. The system integrates ~320,000 lines of clean, functional code across modular cognitive capabilities.
+ASTRA is a unified AGI-inspired framework for autonomous hypothesis generation and validation in astronomy and astrophysics. The system integrates ~320,000 lines of clean, functional code across modular cognitive capabilities. For further details contact the author at glenn.white@open.ac.uk. A much more powerful and up to date version is available at: https://github.com/Tilanthi/ASTRA-dev in a private repo, but you can ask the author for help with this.
 
 ## Overview
 
