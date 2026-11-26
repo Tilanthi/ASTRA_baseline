@@ -1,4 +1,4 @@
-# ASTRA: Autonomous Scientific Discovery in Astrophysics
+# ASTRA: Autonomous Scientific Discovery in Astrophysics - see published paper at: RAS Techniques and Instruments, Volume 5, 2026, rzag088, https://doi.org/10.1093/rasti/rzag088
 
 ASTRA is a unified AGI-inspired framework for autonomous hypothesis generation and validation in astronomy and astrophysics. The system integrates ~320,000 lines of clean, functional code across modular cognitive capabilities.
 
